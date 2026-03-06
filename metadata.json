@@ -1,0 +1,8 @@
+{
+  "name": "15 Escala Pro+",
+  "description": "Sistema Inteligente de Gestão de Escalas e Força de Trabalho (WFM).",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
